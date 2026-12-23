@@ -8,9 +8,9 @@ I am a M.S. in Cell and Gene Therapies candidate at Northeastern University with
 
 ## Projects
 ### Mass Spectrometry Proteomics
-* [BrainDecode](https://github.com/alexmaropakis/BrainDecode) - a pipeline for investigating the role of substituted amino acid peptides in aging and neurodegeneration using mass spectrometry proteomics datasets.
+* NeuroDecode (WIP) - a pipeline for investigating the role of substituted amino acid peptides in aging and neurodegeneration using mass spectrometry proteomics datasets.
 * [MaxQuant in Linux Tutorial](https://github.com/alexmaropakis/MaxQuant_Linux_Tutorial) - a tutorial for using the quantitative proteomics search engine MaxQuant in Linux environments.
-* [FragPipe in Linux Pipeline for the AAS Project](https://github.com/alexmaropakis/FragPipe_Linux_Tutorial) - a pipeline for using the quantitative proteomics search engine FragPipe in Linux environments, particularly for the AAS project. Currently optimized for multiplexed data, label-free submissions are a WIP.
+* [FragPipe in Linux Pipeline for the AAS Project](https://github.com/alexmaropakis/FragPipe_Linux_Tutorial) - a pipeline for using the quantitative proteomics search engine FragPipe in Linux environments, particularly for the AAS project. Currently optimized for multiplexed data.
 * [SAAPedia](https://github.com/alexmaropakis/SAAPedia) - a database of all substituted amino acid peptide sequences identified in Tsour et al., Nature 2026 as well as my own research. Easy, local UI to examine SAAPs, their associated tissues/datasets, and export them as UniProt-style FASTAs with the option to append to a reference proteome and compute reverse decoys. 
 
 ### Behavioral Data Analysis Pipelines
